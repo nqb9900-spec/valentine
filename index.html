@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Valentine Letter</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Aldrich&family=Pixelify+Sans:wght@400..700&family=Dancing+Script:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- Envelope Screen -->
+    <div id="envelope-container">
+      <img src="envelope.png" alt="Envelope" id="envelope" />
+      <p>♡ Letter for You ♡</p>
+    </div>
+
+    <!-- Letter Screen -->
+    <div id="letter-container">
+      <div class="letter-window">
+        <h1 id="letter-title">Will you be my future wife?</h1>
+
+        <img src="cat_heart.gif" class="cat" id="letter-cat" />
+
+        <div class="buttons" id="letter-buttons">
+          <img src="yes.png" class="btn yes-btn" alt="Yes" />
+
+          <div class="no-wrapper">
+            <img src="no.png" class="btn no-btn" alt="No" />
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Quiz Container -->
+    <div id="quiz-container">
+      <div class="quiz-window">
+        <p id="quiz-question"></p>
+        <div id="quiz-options"></div>
+        <p id="quiz-feedback"></p>
+      </div>
+    </div>
+
+    <!-- Full Letter View -->
+    <div id="letter-view">
+      <div class="love-letter">
+        <button class="close-btn" onclick="closeLetter()">×</button>
+        <h2>Gửi em yêu ❤️</h2>
+        <p>Anh không biết nói gì quá lãng mạn, nhưng anh biết rằng có em là điều đặc biệt nhất trong đời anh</p>
+        <p>Cảm ơn em đã ở bên anh, đã hiểu và cùng anh bước qua nhiều khó khăn, em khiến anh tốt hơn mỗi ngày. Em là người anh muốn chia sẻ mọi điều nhỏ nhặt nhất trong cuộc sống.</p>
+        <p>Anh muốn em biết là anh yêu em nhiều lắmmm</p>
+        <p>Happy Valentine's Day! ❤️</p>
+        <p style="text-align: right;">- Biết tuốt</p>
+        <div style="text-align: center;">
+          <img src="love.png" alt="love" style="width: 200px; height: auto;" />
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
